@@ -11,6 +11,8 @@
 | [Лабораторная 5](lab5/README.md) | [lab5.ipynb](lab5/lab5.ipynb) | Масштабирование, кодирование, ColumnTransformer, выборки и пропуски |
 | [Лабораторная 6](lab6/README.md) | [lab6.ipynb](lab6/lab6.ipynb) | Лемматизация, биграммы и TF-IDF |
 | [Лабораторная 7](lab7/README.md) | [lab7.ipynb](lab7/lab7.ipynb) | Чанки, эмбеддинги, расстояния и PCA |
+| [Лабораторная 8](lab8/README.md) | [pca_research.ipynb](lab8/pca_research.ipynb) | PCA, восстановление изображений и шум |
+| [Лабораторная 9](lab9/README.md) | [image_eda.ipynb](lab9/image_eda.ipynb) | EDA изображений, хеши и COCO |
 
 
 ## Запуск
@@ -19,7 +21,7 @@
 
 ```bash
 python -m venv ../susu-labs-env
-../susu-labs-env/bin/python -m pip install numpy pandas scipy matplotlib seaborn openpyxl scikit-learn jupyterlab ipykernel
+../susu-labs-env/bin/python -m pip install -r requirements.txt
 ../susu-labs-env/bin/python -m jupyter lab
 ```
 

@@ -1,0 +1,165 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "carambola.jpg",
+      "width": 396,
+      "height": 210
+    },
+    {
+      "id": 2,
+      "file_name": "cherimoya.jpg",
+      "width": 493,
+      "height": 593
+    },
+    {
+      "id": 3,
+      "file_name": "physalis.jpg",
+      "width": 234,
+      "height": 360
+    },
+    {
+      "id": 4,
+      "file_name": "pitahaya_a.jpg",
+      "width": 510,
+      "height": 314
+    },
+    {
+      "id": 5,
+      "file_name": "pitahaya_b.jpg",
+      "width": 514,
+      "height": 314
+    },
+    {
+      "id": 6,
+      "file_name": "prickly_pear.jpg",
+      "width": 264,
+      "height": 543
+    },
+    {
+      "id": 7,
+      "file_name": "red_cabbage.jpg",
+      "width": 742,
+      "height": 737
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        40,
+        21,
+        316,
+        168
+      ],
+      "area": 53088,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        49,
+        59,
+        395,
+        475
+      ],
+      "area": 187625,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        23,
+        36,
+        188,
+        288
+      ],
+      "area": 54144,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 4,
+      "bbox": [
+        51,
+        31,
+        408,
+        252
+      ],
+      "area": 102816,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 4,
+      "bbox": [
+        51,
+        31,
+        412,
+        252
+      ],
+      "area": 103824,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 5,
+      "bbox": [
+        26,
+        54,
+        212,
+        435
+      ],
+      "area": 92220,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 7,
+      "category_id": 6,
+      "bbox": [
+        74,
+        74,
+        594,
+        589
+      ],
+      "area": 349866,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "carambola"
+    },
+    {
+      "id": 2,
+      "name": "cherimoya"
+    },
+    {
+      "id": 3,
+      "name": "physalis"
+    },
+    {
+      "id": 4,
+      "name": "pitahaya"
+    },
+    {
+      "id": 5,
+      "name": "prickly_pear"
+    },
+    {
+      "id": 6,
+      "name": "red_cabbage"
+    }
+  ]
+}
